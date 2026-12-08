@@ -10,9 +10,10 @@ import { useTheme } from "@/context/ThemeContext";
 import { themeColors } from "@/lib/themeColors";
 
 const aboutPoints = [
-    "Final-year B.Tech Information Technology student at K S Rangasamy College of Technology (CGPA: 8.63 / 10), with hands-on industry experience through my internship at ABB Global Industries and Services Private Limited, Bangalore.",
-    "At ABB Global Industries and Services Private Limited, I designed 300+ automated test cases, resolved 50+ code vulnerabilities, and streamlined CI/CD pipelines — directly improving release velocity and code quality across multiple production projects.",
-    "Comfortable across the full technology stack: Python and C# on the backend, React and Angular on the frontend, and Docker/Kubernetes/Azure DevOps for infrastructure — always with a focus on maintainability and quality.",
+    "Final-year B.Tech Information Technology student at K S Rangasamy College of Technology (CGPA: 8.63 / 10), with hands-on industry experience as an SDE (Software Development Engineer) Intern at Rocketlane (Chennai) and a Software Engineering Intern at ABB Global Industries and Services Private Limited (Bangalore).",
+    "At Rocketlane, I developed Java and Spring Boot backend APIs for CSV migration workflows, implemented parent-child entity deletion across 8 tables with ClickHouse sync, integrated AWS custom-domain cleanup (CloudFront, Route 53, ACM), built a GitHub Actions CI/CD sync workflow, and validated 421 unit tests alongside Karate API regression automation.",
+    "At ABB Global Industries and Services Private Limited, I engineered 300+ automated unit and integration test cases, resolved 50+ SonarQube vulnerabilities, and containerized Azure DevOps CI/CD pipelines — cutting release validation cycles by 45% and boosting test coverage by 80%.",
+    "Collectively across internships, I have built and validated 720+ unit and automated test cases while streamlining CI/CD pipelines (GitHub Actions, Azure DevOps, Docker, Kubernetes) across Java/Spring Boot, Python, C#, React, Angular, PostgreSQL, ClickHouse, and AWS.",
 ];
 
 const quickFacts = [

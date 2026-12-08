@@ -22,17 +22,17 @@ const skillCategories = [
     {
         title: "Backend & APIs",
         emoji: "⚙️",
-        skills: ["Node.js", "Express.js", "REST APIs", "OpenAPI / Swagger", "SQL", "MongoDB"],
+        skills: ["Spring Boot", "Node.js", "Express.js", "REST APIs", "OpenAPI / Swagger", "PostgreSQL", "SQL", "ClickHouse", "MongoDB"],
     },
     {
         title: "Testing",
         emoji: "🧪",
-        skills: ["PyTest", "Jasmine", "Karma", "Unit Testing", "Integration Testing", "API Testing"],
+        skills: ["JUnit", "Karate", "PyTest", "Jasmine", "Karma", "Unit Testing", "Integration Testing", "API Testing"],
     },
     {
         title: "DevOps & Cloud",
         emoji: "☁️",
-        skills: ["Docker", "Kubernetes", "Azure DevOps", "GitHub Actions", "CI/CD", "SonarQube", "Linux / Bash"],
+        skills: ["AWS", "Docker", "Kubernetes", "GitHub Actions", "Azure DevOps", "CI/CD", "Maven", "SonarQube", "Linux / Bash"],
     },
     {
         title: "AI & Tools",

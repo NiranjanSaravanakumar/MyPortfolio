@@ -12,6 +12,29 @@ import { themeColors } from "@/lib/themeColors";
 const experience = [
     {
         id: 1,
+        role: "SDE (Software Development Engineer) Intern",
+        company: "Rocketlane",
+        period: "Sep 2026 – Nov 2026",
+        location: "Chennai, India",
+        type: "Industry Internship",
+        highlights: [
+            "Developed and enhanced backend APIs using Java and Spring Boot, contributing to CSV migration, validation, and data-processing workflows.",
+            "Improved CSV migration update behaviour by preventing blank CSV fields from unintentionally overwriting existing project data, with validation-only support for safer migrations.",
+            "Built an automated Google Sheets synchronisation workflow using GitHub Actions, keeping customer-facing migration templates aligned with source-of-truth CSV fixtures in the repository.",
+            "Implemented parent-child entity deletion across 8 child entity tables, including database cleanup and applicable ClickHouse synchronisation.",
+            "Developed and enhanced REST APIs for custom-domain deletion, integrating AWS infrastructure cleanup workflows involving CloudFront, Route 53, and ACM.",
+            "Strengthened backend reliability through unit testing, Karate API automation, regression testing, and production-like environment verification.",
+            "Executed and validated 421 unit tests for CSV migration changes and verified regression behaviour across two API endpoints.",
+            "Collaborated with senior engineers and reviewers to resolve code review feedback, debug production-related issues, and deliver changes through GitHub pull requests.",
+        ],
+        techStack: [
+            "Java", "Spring Boot", "PostgreSQL", "SQL", "REST APIs",
+            "Karate", "JUnit", "GitHub Actions", "AWS", "Docker",
+            "Git", "Maven", "ClickHouse",
+        ],
+    },
+    {
+        id: 2,
         role: "Software Engineering Intern",
         company: "ABB Global Industries and Services Private Limited",
         period: "Aug 2025 – May 2026",
@@ -33,10 +56,10 @@ const experience = [
 ];
 
 const impactStats = [
-    { label: "Test Cases Written", value: "300+" },
-    { label: "Coverage Increase",  value: "80%"  },
-    { label: "Bugs Eliminated",    value: "50+"  },
-    { label: "Faster CI/CD",       value: "45%"  },
+    { label: "Unit & Automated Tests", value: "720+" },
+    { label: "Coverage Increase",      value: "80%"  },
+    { label: "Bugs Eliminated",        value: "50+"  },
+    { label: "Faster CI/CD",           value: "45%"  },
 ];
 
 export function Experience() {
@@ -150,7 +173,7 @@ export function Experience() {
                     </motion.div>
 
                     {/* ── Experience Card — 3D flip entrance ── */}
-                    <div style={{ maxWidth: 900, margin: "0 auto" }}>
+                    <div className="space-y-8" style={{ maxWidth: 900, margin: "0 auto" }}>
                         {experience.map((item) => (
                             <motion.div
                                 key={item.id}

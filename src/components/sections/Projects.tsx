@@ -363,7 +363,7 @@ export function Projects() {
 
     const overviewStats = [
         { label: "Projects Built",  value: 6,  suffix: "+", icon: <Code2 size={16} />,    color: c.primary },
-        { label: "Internship",      value: 1,  suffix: "",  icon: <Briefcase size={16} />, color: c.primary },
+        { label: "Internships",     value: 2,  suffix: "",  icon: <Briefcase size={16} />, color: c.primary },
         { label: "Tech Skills",     value: 15, suffix: "+", icon: <Cpu size={16} />,       color: c.primary },
     ];
 

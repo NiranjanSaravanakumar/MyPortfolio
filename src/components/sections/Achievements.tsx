@@ -9,7 +9,7 @@ import { useTheme } from "@/context/ThemeContext";
 import { themeColors } from "@/lib/themeColors";
 
 const stats = [
-    { value: "300+", label: "Automated Test Cases Written" },
+    { value: "720+", label: "Unit & Automated Test Cases" },
     { value: "80%", label: "Test Coverage Increase" },
     { value: "50+", label: "Vulnerabilities Resolved" },
     { value: "45%", label: "Faster CI/CD Release Cycles" },
@@ -77,8 +77,9 @@ export function Achievements() {
                             className="max-w-md mx-auto"
                             style={{ color: c.textDesc, fontSize: "1.05rem", lineHeight: 1.8 }}
                         >
-                            Measurable impact delivered during my Software Engineering Internship at{" "}
-                            <span style={{ color: c.primary, fontWeight: 600 }}>ABB Global Industries and Services Private Limited</span> — a Fortune 500 global technology company.
+                            Measurable engineering impact delivered across internships at{" "}
+                            <span style={{ color: c.primary, fontWeight: 600 }}>Rocketlane</span> and{" "}
+                            <span style={{ color: c.primary, fontWeight: 600 }}>ABB Global Industries and Services Private Limited</span> — spanning backend reliability, unit/API testing, and CI/CD pipeline automation.
                         </p>
                     </motion.div>
 
@@ -147,7 +148,7 @@ export function Achievements() {
                             fontFamily: "var(--font-sans, 'Inter', sans-serif)",
                         }}
                     >
-                        Metrics from Software Engineering Internship at ABB Global Industries and Services Private Limited, Bangalore — Aug 2025 to May 2026
+                        Combined metrics from internships at Rocketlane (Chennai, Sep–Nov 2026) and ABB Global Industries and Services Private Limited (Bangalore, Aug 2025–May 2026)
                     </motion.p>
                 </div>
             </motion.div>

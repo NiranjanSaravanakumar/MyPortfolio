@@ -19,10 +19,10 @@ const socialLinks = [
 
 /* ─── Stats ─────────────────────────────────────────────── */
 const stats = [
-    { value: "300+", label: "Automated Tests"    },
-    { value: "45%",  label: "Faster CI/CD"       },
-    { value: "15+",  label: "Projects"           },
-    { value: "3+",   label: "Engineering Domains"},
+    { value: "720+", label: "Unit & Automated Tests" },
+    { value: "45%",  label: "Faster CI/CD"           },
+    { value: "15+",  label: "Projects"               },
+    { value: "3+",   label: "Engineering Domains"    },
 ];
 
 /* ─── Fade-up entrance variants ────────────────────────── */
